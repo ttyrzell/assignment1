@@ -1,0 +1,24 @@
+img 
+{
+    width: 300px;
+}
+body 
+{
+    text-align: center;
+    font-size: larger;
+    background-color: antiquewhite;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+ol 
+{
+    display: inline-block;
+}
+ul 
+{
+    display: inline-block;
+}
+td
+{
+    border: black solid 2px;
+}
